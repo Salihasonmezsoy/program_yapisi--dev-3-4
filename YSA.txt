@@ -1,0 +1,5 @@
+iki tane giris 
+iki tane dugum 
+dort tane dugum 
+bir tane dugum 
+Sigmoid
