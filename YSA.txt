@@ -1,5 +1,5 @@
 iki tane giris 
-iki tane dugum 
+uc tane dugum 
 dort tane dugum 
 bir tane dugum 
 Sigmoid
